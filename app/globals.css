@@ -29,6 +29,11 @@ main {
   text-align: center;
 }
 
+.construction__title {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
 .construction__phrase {
   font-size: 1.5rem;
   margin: 0;
