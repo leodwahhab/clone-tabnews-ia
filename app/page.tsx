@@ -40,7 +40,7 @@ export default function Home() {
   return (
     <main className="construction">
       <Confetti />
-      <h1 className="construction__title">Em Construção</h1>
+      <h1 className="construction__title">Em Obras</h1>
       <p className="construction__phrase">
         Estamos neste exato momento construindo o TabNews, um lugar na internet
         para quem trabalha com tecnologia e precisa consumir conteúdos com valor
